@@ -1,0 +1,7 @@
+100 paisa = 1 rupees
+1000 paisa = 10 rs
+5000 = 50 rs
+10000 paisa  = 100
+
+
+
